@@ -1,6 +1,6 @@
 // pisysmon: wf-panel-pi taskbar widget that shows the CPU temperature and the
 // 5 V input voltage (Raspberry Pi 5 PMIC). Click it to open the pi-sysmon panel.
-// MIT License, Copyright (c) 2026 wvfouram
+// Copyright (c) 2026 claude-cowork-unofficial. Personal use only, see LICENSE
 #include <glibmm.h>
 #include <gtkmm/button.h>
 #include <gtkmm/box.h>
